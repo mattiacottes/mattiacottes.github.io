@@ -142,6 +142,16 @@ cv:
         summary: For the paper "Integrating industrial waste heat recovery into future sustainable Smart Energy Systems", with P. Simeoni, G. Ciotti, A. Meneghetti and G. Nardin.
 
     Publications:
+      - title: "Bridging Sector Coupling and Servitisation: A Multidimensional Framework for Industrial Energy Systems"
+        authors: ["**M. Cottes**", P. Simeoni]
+        journal: Sustainability, 18(23), 12160
+        date: 2026
+        url: https://doi.org/10.3390/su182312160
+      - title: "A Multi-Criteria AHP-Based Framework for Sustainable Municipal Waste Collection"
+        authors: ["**M. Cottes**", P. Simeoni]
+        journal: Sustainability, 17(21), 9430
+        date: 2025
+        url: https://doi.org/10.3390/su17219430
       - title: "Stakeholder-centric model for efficient district heating: Networks interconnection and industrial waste heat in north-eastern Italy"
         authors: ["**M. Cottes**", A. Meneghetti, P. Simeoni]
         journal: Sustainable Energy Technologies and Assessments, 81
@@ -179,10 +189,10 @@ cv:
         url: https://doi.org/10.1016/j.energy.2019.03.104
 
     Conference Papers:
-      - bullet: "**M. Cottes**, P. Simeoni (2025). A Novel SRI-Based Approach for Energy Efficiency in University Campuses: The case of the University of Udine. 30th Summer School Francesco Turco, Lecce."
+      - bullet: "P. Simeoni, **M. Cottes** (2025). A Novel SRI-Based Approach for Energy Efficiency in University Campuses: The case of the University of Udine. 30th Summer School Francesco Turco, Lecce."
       - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2024). Energy Storage in Industrial Case Studies: A Literature Review. 29th Summer School Francesco Turco, Otranto."
       - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2024). Optimizing District Heating Networks: A Case Study of Interconnected Systems. 19th SDEWES Conference, Rome."
-      - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2023). How optimally selecting among internal and external opportunities for waste heat valorization: a case study from the steel industry. 28th Summer School Francesco Turco, Genoa."
+      - bullet: "**M. Cottes**, G. Ciotti, A. Meneghetti, P. Simeoni (2023). How optimally selecting among internal and external opportunities for waste heat valorization: a case study from the steel industry. 28th Summer School Francesco Turco, Genoa."
       - bullet: "G. Ciotti, **M. Cottes**, M. Mazzolini, A. Sappa, P. Simeoni (2019). A decision support system for industrial waste heat recovery: the CE-HEAT project. 24th Summer School Francesco Turco, Brescia."
       - bullet: "P. Simeoni, A. Meneghetti, G. Nardin, G. Ciotti, **M. Cottes** (2018). Integrating industrial waste heat recovery into sustainable Smart Energy Systems. 13th SDEWES Conference, Palermo."
       - bullet: "E. Boufidi, **M. Cottes**, F. Fontaneto (2018). CTHWA dynamic response effects on turbulence measurements in turbomachinery flows. XXIV Biannual Symposium on Measuring Techniques in Turbomachinery, Prague."
