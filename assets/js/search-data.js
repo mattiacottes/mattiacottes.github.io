@@ -39,7 +39,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
+          description: "Curriculum vitae of Mattia Cottes.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -490,6 +490,27 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("mailto:%6D%61%74%74%69%61.%63%6F%74%74%65%73@%75%6E%69%75%64.%69%74", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/mattia-cottes-108208141", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0001-5958-7959", "_blank");
+        },
+      },{
+        id: 'social-scopus',
+        title: 'Scopus',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.scopus.com/authid/detail.uri?authorId=57208149839", "_blank");
         },
       },{
         id: 'social-rss',
