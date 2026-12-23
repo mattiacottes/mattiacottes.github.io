@@ -2,7 +2,8 @@
 layout: about
 title: about
 permalink: /
-description: Personal website of Mattia Cottes.
+subtitle: Assistant Professor (RTDa), University of Udine
+description: Mattia Cottes, Assistant Professor at the University of Udine. Research on smart energy systems, circular economy and sustainable logistics.
 noindex: false # let search engines index this page
 sitemap: true
 og_image: https://mattiacottes.github.io/assets/img/mattia-cottes.png # preview image for shared links
@@ -30,4 +31,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-This is the personal website of Mattia Cottes.
+I am an Assistant Professor (RTDa) at the Polytechnic Department of Engineering and Architecture of the [University of Udine](https://www.uniud.it), Italy.
+
+My research focuses on smart energy systems, circular economy and urban-industrial symbiosis, and on logistic systems based on renewable and innovative fuels. I develop decision support methodologies for multi-criteria decisions in these fields.
+
+I received my PhD in Energy and Environmental Engineering Science from the University of Udine in 2022, and I was a visiting researcher at Lappeenranta University of Technology (LUT), Finland, in 2021.
+
+More details are in my [CV]({{ '/cv/' | relative_url }}).
