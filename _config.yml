@@ -55,8 +55,9 @@ external_services:
 navbar_fixed: true
 footer_fixed: true
 search_enabled: true
-socials_in_search: true
-posts_in_search: true
+socials_in_search: false # set to true to find your social profiles in the search
+posts_in_search: false # set to true to find blog posts in the search
+collections_in_search: false # set to true to find items of collections (news, projects, books, teachings) in the search
 bib_search: true
 
 # Dimensions
