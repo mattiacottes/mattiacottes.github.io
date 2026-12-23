@@ -157,11 +157,23 @@ cv:
         journal: Sustainable Energy Technologies and Assessments, 81
         date: 2025
         url: https://doi.org/10.1016/j.seta.2025.104431
+      - title: "A novel SRI based approach for energy efficiency in university campuses: the case of the University of Udine"
+        authors: [P. Simeoni, "**M. Cottes**"]
+        journal: Proceedings of the 30th Summer School Francesco Turco, Lecce
+        date: 2025
+      - title: "Energy Storage in Industrial Case Studies: A Literature Review"
+        authors: ["**M. Cottes**", A. Meneghetti, P. Simeoni]
+        journal: Proceedings of the 29th Summer School Francesco Turco, Otranto
+        date: 2024
       - title: "Assessing the Techno-Economic Feasibility of Waste Electric and Electronic Equipment Treatment Plant: A Multi-Decisional Modeling Approach"
         authors: ["**M. Cottes**", M. Mainardis, P. Simeoni]
         journal: Sustainability, 15(23), 16248
         date: 2023
         url: https://doi.org/10.3390/su152316248
+      - title: "How optimally selecting among internal and external opportunities for waste heat valorization: a case study from the steel industry"
+        authors: ["**M. Cottes**", G. Ciotti, A. Meneghetti, P. Simeoni]
+        journal: Proceedings of the 28th Summer School Francesco Turco, Genoa
+        date: 2023
       - title: "Respirometry tests in wastewater treatment: Why and how? A critical review"
         authors: [M. Mainardis, M. Buttazzoni, "**M. Cottes**", A. Moretti, D. Goi]
         journal: Science of the Total Environment, 793
@@ -182,18 +194,18 @@ cv:
         journal: Journal of Cleaner Production, 262
         date: 2020
         url: https://doi.org/10.1016/j.jclepro.2020.121435
+      - title: "A decision support system for industrial waste heat recovery: The CE-HEAT project"
+        authors: [G. Ciotti, "**M. Cottes**", M. Mazzolini, A. Sappa, P. Simeoni]
+        journal: Proceedings of the 24th Summer School Francesco Turco, Brescia
+        date: 2019
       - title: Integrating industrial waste heat recovery into sustainable smart energy systems
         authors: [P. Simeoni, G. Ciotti, "**M. Cottes**", A. Meneghetti]
         journal: Energy, 175, 941-951
         date: 2019
         url: https://doi.org/10.1016/j.energy.2019.03.104
 
-    Conference Papers:
-      - bullet: "P. Simeoni, **M. Cottes** (2025). A Novel SRI-Based Approach for Energy Efficiency in University Campuses: The case of the University of Udine. 30th Summer School Francesco Turco, Lecce."
-      - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2024). Energy Storage in Industrial Case Studies: A Literature Review. 29th Summer School Francesco Turco, Otranto."
+    Other Conference Papers:
       - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2024). Optimizing District Heating Networks: A Case Study of Interconnected Systems. 19th SDEWES Conference, Rome."
-      - bullet: "**M. Cottes**, G. Ciotti, A. Meneghetti, P. Simeoni (2023). How optimally selecting among internal and external opportunities for waste heat valorization: a case study from the steel industry. 28th Summer School Francesco Turco, Genoa."
-      - bullet: "G. Ciotti, **M. Cottes**, M. Mazzolini, A. Sappa, P. Simeoni (2019). A decision support system for industrial waste heat recovery: the CE-HEAT project. 24th Summer School Francesco Turco, Brescia."
       - bullet: "P. Simeoni, A. Meneghetti, G. Nardin, G. Ciotti, **M. Cottes** (2018). Integrating industrial waste heat recovery into sustainable Smart Energy Systems. 13th SDEWES Conference, Palermo."
       - bullet: "E. Boufidi, **M. Cottes**, F. Fontaneto (2018). CTHWA dynamic response effects on turbulence measurements in turbomachinery flows. XXIV Biannual Symposium on Measuring Techniques in Turbomachinery, Prague."
 
