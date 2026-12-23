@@ -5,14 +5,16 @@ permalink: /
 description: Personal website of Mattia Cottes.
 noindex: false # let search engines index this page
 sitemap: true
+og_image: https://mattiacottes.github.io/assets/img/mattia-cottes.png # preview image for shared links
 
-# Uncomment and fill in to show a photo and contact details:
-# profile:
-#   align: right
-#   image: prof_pic.jpg # replace assets/img/prof_pic.jpg, which is still the sample photo
-#   image_circular: false # crops the image to make it circular
-#   more_info: >
-#     <p>your address</p>
+profile:
+  align: right
+  image: mattia-cottes.png
+  image_alt: Mattia Cottes
+  image_circular: true # crops the image to make it circular
+  more_info: >
+    <p><a href="mailto:mattia.cottes@uniud.it">mattia.cottes@uniud.it</a></p>
+    <p>Office: <a href="tel:+390432558030">+39 0432 558030</a></p>
 
 selected_papers: false # set to true once _bibliography/papers.bib holds your papers
 social: true # includes social icons at the bottom of the page
