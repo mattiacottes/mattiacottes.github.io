@@ -83,7 +83,9 @@ pirsch_analytics: # your Pirsch analytics site ID (length 32 characters)
 openpanel_analytics: # your Openpanel analytics client ID (format: XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX)
 
 # For Google Search Console, see https://support.google.com/webmasters/answer/9008080?hl=en#meta_tag_verification&zippy=%2Chtml-tag
-google_site_verification: fBODXKzvWh04mPTHAyTK8x3b1a57YdSeQg2q2mWbm3I # your google-site-verification ID (Google Search Console)
+google_site_verification: # your google-site-verification IDs (Google Search Console), one for each Google account
+  - 0JANrL8nRMx_RAUXZSvxUTW0k3cg6llK2X9_Qz7jc-s
+  - fBODXKzvWh04mPTHAyTK8x3b1a57YdSeQg2q2mWbm3I
 bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 
 # -----------------------------------------------------------------------------
