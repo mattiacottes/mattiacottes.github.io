@@ -1,17 +1,28 @@
 cv:
   name: Mattia Cottes
-  headline: Assistant Professor (RTDa), University of Udine
+  headline: Postdoctoral Researcher, University of Udine
   email: mattia.cottes@uniud.it
   phone: "+39 0432 558030"
   location: Udine, Italy
   website: https://mattiacottes.github.io/
+  social_networks:
+    - network: LinkedIn
+      username: mattia-cottes-108208141
+    - network: ORCID
+      username: 0000-0001-5958-7959
 
   sections:
     Experience:
       - company: University of Udine
+        position: Postdoctoral Researcher
+        location: Udine, Italy
+        start_date: 2026-06
+
+      - company: University of Udine
         position: Assistant Professor (RTDa)
         location: Udine, Italy
         start_date: 2023-02
+        end_date: 2026-01
         highlights:
           - Research on smart energy systems, circular economy and urban-industrial symbiosis for energy efficiency and renewable energy, and on logistic systems using renewable and innovative fuels (CH4, H2).
           - "Teaching: Environmental compatibility of industrial plants."
@@ -34,14 +45,6 @@ cv:
         highlights:
           - Application of Smart Readiness Indicators (SRI) to the University Campus within the S3UNICA project.
           - Comparison with other performance indicators, and use of a decision support system to prioritize interventions that increase campus performance.
-
-      - company: Lappeenranta University of Technology (LUT)
-        position: Visiting Researcher
-        location: Lappeenranta, Finland
-        start_date: 2021-08
-        end_date: 2021-11
-        highlights:
-          - Collaboration with the Departments of Electrical Engineering and Sustainable Solutions (Prof. Samuli Honkapuro, Dr. Ville Tikka, Prof. Jouni Havukainen).
 
       - company: University of Udine
         position: Research Fellow
