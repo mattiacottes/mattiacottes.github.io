@@ -1,189 +1,225 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  name: Mattia Cottes
+  headline: Postdoctoral Researcher, University of Udine
+  email: mattia.cottes@uniud.it
+  phone: "+39 0432 558030"
+  location: Udine, Italy
+  website: https://mattiacottes.github.io/
   social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
     - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+      username: mattia-cottes-108208141
+    - network: ORCID
+      username: 0000-0001-5958-7959
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: University of Udine
+        position: Postdoctoral Researcher
+        location: Udine, Italy
+        start_date: 2026-06
+
+      - company: University of Udine
+        position: Assistant Professor (RTDa)
+        location: Udine, Italy
+        start_date: 2023-02
+        end_date: 2026-01
         highlights:
-          - Relativity
-          - Description 2.
+          - Research on smart energy systems, circular economy and urban-industrial symbiosis for energy efficiency and renewable energy, and on logistic systems using renewable and innovative fuels (CH4, H2).
+          - "Teaching: Environmental compatibility of industrial plants."
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: University of Udine
+        position: Postdoctoral Research Collaborator
+        location: Udine, Italy
+        start_date: 2022-08
+        end_date: 2022-12
         highlights:
-          - Description 1.
-          - Description 2.
+          - Research support in sustainable logistics, applying the developed model to the industrial ecosystem of the Udine south area.
+          - Analysis of sources, causes and effects of emissions when further renewable sources are integrated, to optimize on-site production and logistics.
+          - Evaluation of strategies for managing internal goods logistics from the point of view of industrial metabolism.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: University of Udine
+        position: Postdoctoral Research Collaborator
+        location: Udine, Italy
+        start_date: 2022-03
+        end_date: 2022-07
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Application of Smart Readiness Indicators (SRI) to the University Campus within the S3UNICA project.
+          - Comparison with other performance indicators, and use of a decision support system to prioritize interventions that increase campus performance.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: Lappeenranta University of Technology (LUT)
+        position: Visiting Researcher
+        location: Lappeenranta, Finland
+        start_date: 2021-08
+        end_date: 2021-11
+        highlights:
+          - Collaboration with the Departments of Electrical Engineering and Sustainable Solutions (Prof. Samuli Honkapuro, Dr. Ville Tikka, Prof. Jouni Havukainen).
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: University of Udine
+        position: Research Fellow
+        location: Udine, Italy
+        start_date: 2018-06
+        end_date: 2018-10
+        highlights:
+          - Special waste recovery for the development of circular economy models in the regional context.
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - company: Von Karman Institute for Fluid Dynamics, Rhode-Saint-Genèse
+        position: Trainee
+        location: Belgium
+        start_date: 2017-10
+        end_date: 2018-01
+        highlights:
+          - Development of a Matlab model of the behavior of a constant temperature hot wire anemometer, supervised by Fabrizio Fontaneto and Elissavet Boufidi.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - company: EXPO Milano 2015
+        position: Volunteer
+        location: Milan, Italy
+        start_date: 2015-10
+        end_date: 2015-10
+        highlights:
+          - Visitor assistance.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+      - company: Danieli INDE
+        position: Trainee
+        location: Pradamano, Italy
+        start_date: 2012-03
+        end_date: 2012-03
+        highlights:
+          - CAD drawing.
 
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - company: Nogva Motorfabrikk
+        position: Trainee
+        location: Søvik, Norway
+        start_date: 2011-09
+        end_date: 2011-09
+        highlights:
+          - Tests of naval engines and assembly of gearboxes.
 
-    Languages:
-      - name: German
-        summary: "Native speaker"
+    Education:
+      - institution: University of Udine
+        location: Udine, Italy
+        area: Energy and Environmental Engineering Science
+        degree: PhD
+        end_date: 2022
+        highlights:
+          - "Thesis: Decision support methodology for sustainable smart energy systems integration."
 
-      - name: English
-        summary: "Fluent"
+      - institution: University of Udine
+        location: Udine, Italy
+        area: Mechanical Engineering
+        degree: MSc
+        end_date: 2018-03
+        highlights:
+          - "Thesis: Thermal wiring of the city of Udine through a district heating network."
+          - "Final grade: 110/110."
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - institution: University of Udine
+        location: Udine, Italy
+        area: Mechanical Engineering
+        degree: BSc
+        end_date: 2016-03
+        highlights:
+          - "Thesis: Design and experimental analysis of a Savonius vertical axis wind turbine."
+          - "Final grade: 99/110."
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+    Research Interests:
+      - bullet: Decision support methodologies for multi-criteria decisions applied to smart energy systems
+      - bullet: Circular economy, waste recovery and urban-industrial symbiosis
+      - bullet: Logistic systems, renewable and innovative fuels
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+      - name: S3UNICA, Interreg Europe (2019 - 2023)
+        summary: Innovative products, processes and solutions for energy efficient university campuses, and quadruple helix approaches for innovation policies. With the University of Malaga, Lappeenranta University of Technology and the University of Trieste.
+      - name: CITYCIRCLE, Interreg Central Europe (2020 - 2022)
+        summary: Innovative business models for industrial symbiosis projects in the field of energy. With the Technical University of Košice and FH Vorarlberg University of Applied Sciences.
+      - name: CE-HEAT, Interreg Central Europe (2017 - 2019)
+        summary: Decision support system for selecting the best technologies to recover waste heat from industrial plants. With Jan Evangelista Purkyně University in Ústí nad Labem.
 
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Awards:
+      - title: SDEWES Best Paper Award
+        name: SDEWES Best Paper Award
+        date: 2018
+        awarder: 13th Conference on Sustainable Development of Energy, Water and Environment Systems
+        summary: For the paper "Integrating industrial waste heat recovery into future sustainable Smart Energy Systems", with P. Simeoni, G. Ciotti, A. Meneghetti and G. Nardin.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+    Publications:
+      - title: "Stakeholder-centric model for efficient district heating: Networks interconnection and industrial waste heat in north-eastern Italy"
+        authors: ["**M. Cottes**", A. Meneghetti, P. Simeoni]
+        journal: Sustainable Energy Technologies and Assessments, 81
+        date: 2025
+        url: https://doi.org/10.1016/j.seta.2025.104431
+      - title: "Assessing the Techno-Economic Feasibility of Waste Electric and Electronic Equipment Treatment Plant: A Multi-Decisional Modeling Approach"
+        authors: ["**M. Cottes**", M. Mainardis, P. Simeoni]
+        journal: Sustainability, 15(23), 16248
+        date: 2023
+        url: https://doi.org/10.3390/su152316248
+      - title: "Respirometry tests in wastewater treatment: Why and how? A critical review"
+        authors: [M. Mainardis, M. Buttazzoni, "**M. Cottes**", A. Moretti, D. Goi]
+        journal: Science of the Total Environment, 793
+        date: 2021
+        url: https://doi.org/10.1016/j.scitotenv.2021.148607
+      - title: "100% renewable wastewater treatment plants: Techno-economic assessment using a modelling and optimization approach"
+        authors: [P. E. Campana, M. Mainardis, A. Moretti, "**M. Cottes**"]
+        journal: Energy Conversion and Management, 239
+        date: 2021
+        url: https://doi.org/10.1016/j.enconman.2021.114214
+      - title: "Demand-Response Application in Wastewater Treatment Plants Using Compressed Air Storage System: A Modelling Approach"
+        authors: ["**M. Cottes**", M. Mainardis, D. Goi, P. Simeoni]
+        journal: Energies, 13(18), 4780
+        date: 2020
+        url: https://doi.org/10.3390/en13184780
+      - title: "Evaluating the environmental and economic impact of fruit and vegetable waste valorisation: The lettuce waste study-case"
+        authors: [S. Plazzotta, "**M. Cottes**", P. Simeoni, L. Manzocco]
+        journal: Journal of Cleaner Production, 262
+        date: 2020
+        url: https://doi.org/10.1016/j.jclepro.2020.121435
+      - title: Integrating industrial waste heat recovery into sustainable smart energy systems
+        authors: [P. Simeoni, G. Ciotti, "**M. Cottes**", A. Meneghetti]
+        journal: Energy, 175, 941-951
+        date: 2019
+        url: https://doi.org/10.1016/j.energy.2019.03.104
+
+    Conference Papers:
+      - bullet: "**M. Cottes**, P. Simeoni (2025). A Novel SRI-Based Approach for Energy Efficiency in University Campuses: The case of the University of Udine. 30th Summer School Francesco Turco, Lecce."
+      - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2024). Energy Storage in Industrial Case Studies: A Literature Review. 29th Summer School Francesco Turco, Otranto."
+      - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2024). Optimizing District Heating Networks: A Case Study of Interconnected Systems. 19th SDEWES Conference, Rome."
+      - bullet: "**M. Cottes**, A. Meneghetti, P. Simeoni (2023). How optimally selecting among internal and external opportunities for waste heat valorization: a case study from the steel industry. 28th Summer School Francesco Turco, Genoa."
+      - bullet: "G. Ciotti, **M. Cottes**, M. Mazzolini, A. Sappa, P. Simeoni (2019). A decision support system for industrial waste heat recovery: the CE-HEAT project. 24th Summer School Francesco Turco, Brescia."
+      - bullet: "P. Simeoni, A. Meneghetti, G. Nardin, G. Ciotti, **M. Cottes** (2018). Integrating industrial waste heat recovery into sustainable Smart Energy Systems. 13th SDEWES Conference, Palermo."
+      - bullet: "E. Boufidi, **M. Cottes**, F. Fontaneto (2018). CTHWA dynamic response effects on turbulence measurements in turbomachinery flows. XXIV Biannual Symposium on Measuring Techniques in Turbomachinery, Prague."
+
+    Other Talks:
+      - bullet: Final conference of the Interreg Central Europe project CITYCIRCLE, Varaždin (online), 24 March 2022
+      - bullet: Exchange of experience of the Interreg Europe project S3UNICA, Trieste (online), 24 June 2021. Presentation of an SRI-based decision support system for prioritizing efficiency measures in university campuses
+
+    Teaching:
+      - bullet: "Environmental compatibility of industrial plants (Compatibilità ambientale degli impianti industriali), 6 ECTS, MSc in Mechanical Engineering, University of Udine: academic years 2022-2023 (60 h), 2023-2024 (48 h) and 2024-2025 (48 h)"
+      - bullet: "Teaching assistant for the same course: academic years 2018-2019 to 2021-2022"
+      - bullet: "Co-advisor of 4 master's theses and 2 bachelor's theses"
+
+    Collaborations and Reviewing:
+      - bullet: "International collaborations: Mälardalen University, School of Business, Society and Engineering; Lappeenranta University of Technology (LUT)"
+      - bullet: "Reviewer since 2020 for Applied Sciences, Designs, Energy Conversion and Management, Entropy, Journal of Environmental Management, Sustainability, Utilities Policy and Water Policy"
+
+    Courses and Summer Schools:
+      - bullet: "modeFRONTIER base and advanced courses on multi-objective optimization, Enginsoft (2020)"
+      - bullet: "Summer School Francesco Turco, AIDI, University of Bergamo, online (2020)"
+      - bullet: "Summer School Francesco Turco, AIDI, University of Brescia (2019). Best Team Award in the team game activity"
+      - bullet: "Summer School on 3D printing of Functional Materials for Energy Systems, Technical University of Denmark (2019)"
+      - bullet: "Summer School on Parallel Computing, Cineca, Rome (2019)"
+      - bullet: "Introduction to Parallel Computing with MPI and OpenMP, Cineca, Rome (2019)"
+      - bullet: "Introduction to Scientific and Technical Computing in C, Cineca, Milan (2019)"
+      - bullet: "Mathworks online workshops on Raspberry Pi and Arduino, mapping, and parallel computing with Matlab (2020 - 2021)"
+
+    Computer Skills:
+      - label: Programming
+        details: MATLAB, C, parallel computing with MPI and OpenMP
+      - label: Decision making and optimization
+        details: Multi-criteria decision making with modeFRONTIER
+      - label: Tools
+        details: Windows and Microsoft Office, LaTeX, basic Linux and Git
+
+    Languages:
+      - name: Italian
+        summary: Mother tongue
+      - name: English
+        summary: Professional

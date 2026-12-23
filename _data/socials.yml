@@ -4,6 +4,9 @@
 # cv_pdf: /assets/pdf/example_pdf.pdf # path to your CV PDF file
 email: mattia.cottes@uniud.it # your email address
 # inspirehep_id: 1010907 # Inspire HEP author ID
+linkedin_username: mattia-cottes-108208141 # your LinkedIn user name
+orcid_id: 0000-0001-5958-7959 # your ORCID ID
+scopus_id: 57208149839 # your profile on Scopus
 rss_icon: true # comment this line to hide the RSS icon
 # scholar_userid: qc6CJjYAAAAJ # your Google Scholar ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
